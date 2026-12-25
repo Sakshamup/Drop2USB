@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1020">
+    <meta name="description" content="Transfer photos directly from your phone to your USB drive with Drop2USB.">
+    <title>Drop2USB — Simple Photo Transfer</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="container">
+
+        <nav class="navbar">
+            <a class="brand" href="/">
+                <div class="logo">
+                    <span>D</span><span>2</span><span>U</span>
+                </div>
+                <span class="brand-name">Drop2USB</span>
+            </a>
+
+            <div class="nav-tag" id="usbStatus">
+    <span class="live-dot" id="usbStatusDot"></span>
+    <span id="usbStatusText">Checking USB...</span>
+</div>
+        </nav>
+
+        <section class="hero">
+            <div class="hero-badge">
+                <span class="badge-icon">✦</span>
+                PHONE TO USB, MADE SIMPLE
+            </div>
+
+            <h1>
+                Your photos.<br>
+                <span>Right where they belong.</span>
+            </h1>
+
+            <p class="hero-description">
+                Send photos from your phone straight to your USB drive.
+                No cables. No complicated setup.
+            </p>
+        </section>
+
+        <section class="upload-card">
+
+            <div class="card-heading">
+                <div>
+                    <span class="eyebrow">PHOTO TRANSFER</span>
+                    <h2>Upload your photos</h2>
+                    <p>Choose your memories. We'll handle the transfer.</p>
+                </div>
+
+                <div class="card-icon">↗</div>
+            </div>
+
+            <div class="drop-area" id="dropArea">
+
+                <input
+                    type="file"
+                    id="fileInput"
+                    accept="image/jpeg,image/png,image/webp"
+                    multiple
+                    hidden
+                >
+
+                <div class="upload-illustration">
+                    <div class="upload-icon">↑</div>
+                    <div class="upload-spark spark-one">✦</div>
+                    <div class="upload-spark spark-two">✧</div>
+                </div>
+
+                <h3>Drop your photos here</h3>
+
+                <p class="drop-description">
+                    Drag and drop your images, or browse files from your device.
+                </p>
+
+                <button id="browseBtn" class="browse-btn" type="button">
+                    <span>＋</span> Browse Photos
+                </button>
+
+                <div class="file-formats">
+                    <span>JPG</span>
+                    <span>PNG</span>
+                    <span>WEBP</span>
+                    <span>Multiple files supported</span>
+                </div>
+            </div>
+
+            <div id="previewContainer" class="preview-container"></div>
+
+            <button id="uploadBtn" class="upload-btn" disabled>
+                <span>↑</span>
+                Upload Photos
+                <span class="button-arrow">→</span>
+            </button>
+
+            <div id="status" class="status" role="status" aria-live="polite"></div>
+
+            <div class="destination">
+                <div class="destination-icon">▣</div>
+                <div class="destination-info">
+                    <span class="destination-label">SAVING DESTINATION</span>
+                    <strong>USB Drive <span class="drive-letter">D:</span></strong>
+                    <small>D:\Drop2USB\Photos</small>
+                </div>
+                <div class="destination-check">✓</div>
+            </div>
+
+        </section>
+
+        <section class="features">
+            <div class="feature-item">
+                <div class="feature-icon">↗</div>
+                <div>
+                    <strong>Direct transfer</strong>
+                    <span>Files go straight to USB</span>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="feature-icon">⌁</div>
+                <div>
+                    <strong>No cloud storage</strong>
+                    <span>Your files stay on your device's destination</span>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <div class="feature-icon">◇</div>
+                <div>
+                    <strong>Easy to use</strong>
+                    <span>Just select and upload</span>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-brand">
+                <div class="footer-logo">D2U</div>
+                <span>Drop2USB</span>
+            </div>
+
+            <p>Made for effortless photo transfers.</p>
+
+            <span class="footer-copyright">© 2026 Drop2USB</span>
+        </footer>
+
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

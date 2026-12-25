@@ -1,0 +1,28 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Uploaded photos and generated files
+uploads/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Cloudflare executable
+cloudflared.exe
+cloudflared.exe.exe

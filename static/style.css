@@ -1,0 +1,839 @@
+
+/* =========================================
+   DROP2USB — PREMIUM DARK UI
+========================================= */
+
+:root {
+    --background: #080d1a;
+    --surface: #111a2c;
+    --surface-light: #172238;
+    --primary: #6285ff;
+    --primary-light: #8ba5ff;
+    --text: #f4f6ff;
+    --muted: #929db4;
+    --border: rgba(255, 255, 255, 0.09);
+    --success: #4adea2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 30px 20px;
+    overflow-x: hidden;
+    position: relative;
+    background:
+        radial-gradient(ellipse at 50% -20%, #192c57 0%, transparent 55%),
+        var(--background);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* Background decoration */
+
+.background-glow {
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(110px);
+    opacity: 0.12;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.glow-one {
+    background: #426aff;
+    top: 15%;
+    left: -180px;
+}
+
+.glow-two {
+    background: #883dff;
+    right: -180px;
+    bottom: 5%;
+}
+
+/* Main layout */
+
+.container {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 65px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.logo {
+    width: 43px;
+    height: 43px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #7091ff, #465de8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 22px rgba(77, 110, 255, 0.3);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.logo span:nth-child(2) {
+    color: #c9d5ff;
+}
+
+.brand-name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.7px;
+}
+
+.nav-tag {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--muted);
+    font-size: 12px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid var(--border);
+    padding: 9px 14px;
+    border-radius: 30px;
+}
+
+.live-dot {
+    width: 7px;
+    height: 7px;
+    background: var(--success);
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(74, 222, 162, 0.6);
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid rgba(113, 143, 255, 0.22);
+    background: rgba(91, 119, 255, 0.08);
+    color: #a8baff;
+    border-radius: 30px;
+    padding: 8px 14px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    margin-bottom: 23px;
+}
+
+.badge-icon {
+    color: #91a8ff;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(36px, 6vw, 55px);
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+    font-weight: 700;
+    margin-bottom: 17px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #7896ff, #b18cff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-description {
+    max-width: 470px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   UPLOAD CARD
+========================================= */
+
+.upload-card {
+    background: linear-gradient(
+        145deg,
+        rgba(23, 34, 56, 0.97),
+        rgba(15, 24, 42, 0.97)
+    );
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 23px;
+    padding: 30px;
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.eyebrow {
+    color: #91a9ff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.card-heading h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 23px;
+    margin: 7px 0;
+    letter-spacing: -0.6px;
+}
+
+.card-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.card-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 13px;
+    display: grid;
+    place-items: center;
+    background: rgba(101, 132, 255, 0.12);
+    border: 1px solid rgba(101, 132, 255, 0.17);
+    color: #9bb0ff;
+    font-size: 23px;
+}
+
+/* =========================================
+   DROP AREA
+========================================= */
+
+.drop-area {
+    min-height: 270px;
+    border: 1.5px dashed rgba(123, 151, 255, 0.35);
+    border-radius: 17px;
+    background:
+        radial-gradient(
+            circle at 50% 20%,
+            rgba(90, 119, 255, 0.09),
+            transparent 65%
+        ),
+        rgba(9, 16, 31, 0.42);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 18px;
+    text-align: center;
+    transition: all 0.25s ease;
+}
+
+.drop-area:hover {
+    border-color: rgba(123, 151, 255, 0.75);
+    background-color: rgba(72, 100, 200, 0.08);
+}
+
+.drop-area.dragover {
+    border-color: #7898ff;
+    background: rgba(92, 125, 255, 0.15);
+    transform: scale(1.01);
+    box-shadow: inset 0 0 30px rgba(92, 125, 255, 0.1);
+}
+
+.upload-illustration {
+    position: relative;
+    margin-bottom: 17px;
+}
+
+.upload-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 20px;
+    display: grid;
+    place-items: center;
+    font-size: 34px;
+    font-weight: 400;
+    color: #9bb0ff;
+    background: linear-gradient(
+        145deg,
+        rgba(105, 137, 255, 0.2),
+        rgba(105, 137, 255, 0.06)
+    );
+    border: 1px solid rgba(125, 151, 255, 0.2);
+    box-shadow: 0 8px 30px rgba(75, 105, 255, 0.12);
+}
+
+.upload-spark {
+    position: absolute;
+    color: #a7b8ff;
+    font-size: 17px;
+}
+
+.spark-one {
+    top: -8px;
+    right: -12px;
+}
+
+.spark-two {
+    bottom: -3px;
+    left: -13px;
+}
+
+.drop-area h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.drop-description {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 19px;
+}
+
+/* Buttons */
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+.browse-btn {
+    padding: 12px 23px;
+    border-radius: 10px;
+    color: white;
+    background: linear-gradient(135deg, #688aff, #5368ec);
+    font-size: 13px;
+    box-shadow: 0 5px 18px rgba(82, 108, 245, 0.22);
+}
+
+.browse-btn span {
+    margin-right: 5px;
+    font-size: 16px;
+}
+
+.browse-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(82, 108, 245, 0.35);
+}
+
+.browse-btn:active {
+    transform: translateY(0);
+}
+
+.file-formats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-top: 20px;
+    color: #78869f;
+    font-size: 10px;
+}
+
+.file-formats span:not(:last-child) {
+    padding: 4px 7px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.055);
+    color: #aebbd1;
+    font-weight: 700;
+}
+
+.file-formats span:last-child {
+    margin-left: 3px;
+}
+
+/* =========================================
+   PREVIEW
+========================================= */
+
+.preview-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.preview-container img {
+    width: 100%;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 11px;
+    border: 1px solid var(--border);
+    transition: transform 0.2s ease;
+}
+
+.preview-container img:hover {
+    transform: scale(1.04);
+}
+
+/* =========================================
+   UPLOAD BUTTON
+========================================= */
+
+.upload-btn {
+    width: 100%;
+    min-height: 54px;
+    padding: 14px 20px;
+    margin-top: 22px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    color: white;
+    background: linear-gradient(100deg, #6587ff, #795cf1);
+    font-size: 14px;
+    box-shadow: 0 7px 25px rgba(91, 106, 242, 0.2);
+}
+
+.upload-btn span {
+    font-size: 18px;
+}
+
+.upload-btn .button-arrow {
+    position: absolute;
+    right: 20px;
+}
+
+.upload-btn:not(:disabled):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(91, 106, 242, 0.35);
+}
+
+.upload-btn:disabled {
+    background: #34415d;
+    color: #8995ad;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* =========================================
+   STATUS
+========================================= */
+
+.status {
+    margin-top: 15px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   DESTINATION
+========================================= */
+
+.destination {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 23px;
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: rgba(7, 13, 26, 0.35);
+}
+
+.destination-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    display: grid;
+    place-items: center;
+    background: rgba(89, 125, 255, 0.12);
+    color: #9bb0ff;
+    font-size: 22px;
+}
+
+.destination-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    flex: 1;
+    min-width: 0;
+}
+
+.destination-label {
+    color: #8291aa;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+}
+
+.destination-info strong {
+    font-size: 13px;
+}
+
+.drive-letter {
+    color: #8faaff;
+}
+
+.destination-info small {
+    color: var(--muted);
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+.destination-check {
+    width: 25px;
+    height: 25px;
+    display: grid;
+    place-items: center;
+    color: var(--success);
+    background: rgba(74, 222, 162, 0.1);
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+/* =========================================
+   FEATURES
+========================================= */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+    margin-top: 23px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 14px 11px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.025);
+}
+
+.feature-icon {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    background: rgba(100, 130, 255, 0.12);
+    color: #9aafff;
+    font-size: 17px;
+}
+
+.feature-item div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.feature-item strong {
+    font-size: 11px;
+    color: #e4e9f6;
+}
+
+.feature-item span {
+    font-size: 10px;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #d8e0f1;
+    font-weight: 700;
+}
+
+.footer-logo {
+    width: 27px;
+    height: 27px;
+    display: grid;
+    place-items: center;
+    background: #526fe9;
+    border-radius: 8px;
+    color: white;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.footer-copyright {
+    font-size: 10px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 15px;
+    }
+
+    .navbar {
+        margin-bottom: 48px;
+    }
+
+    .nav-tag {
+        font-size: 10px;
+        padding: 8px 10px;
+    }
+
+    .brand-name {
+        font-size: 17px;
+    }
+
+    .hero {
+        margin-bottom: 29px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 9vw, 45px);
+        letter-spacing: -1.7px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+        max-width: 340px;
+    }
+
+    .upload-card {
+        padding: 21px 17px;
+        border-radius: 18px;
+    }
+
+    .card-heading h2 {
+        font-size: 20px;
+    }
+
+    .card-heading p {
+        font-size: 11px;
+    }
+
+    .drop-area {
+        min-height: 245px;
+        padding: 22px 12px;
+    }
+
+    .preview-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .preview-container img {
+        height: 90px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .feature-item {
+        padding: 12px;
+    }
+
+    .feature-item strong {
+        font-size: 12px;
+    }
+
+    .feature-item span {
+        font-size: 11px;
+    }
+
+    footer {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 360px) {
+    .nav-tag {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .upload-card {
+        padding: 16px 12px;
+    }
+
+    .destination {
+        gap: 9px;
+        padding: 11px;
+    }
+}
+
+/* =========================================
+   PHOTO PREVIEW CARDS
+========================================= */
+
+.preview-card {
+    position: relative;
+    min-width: 0;
+    padding: 7px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid var(--border);
+    overflow: hidden;
+}
+
+.preview-card img {
+    display: block;
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.preview-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 2px 2px;
+    text-align: left;
+}
+
+.preview-name {
+    color: #e5eaff;
+    font-size: 10px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.preview-size {
+    color: var(--muted);
+    font-size: 9px;
+}
+
+.remove-preview {
+    position: absolute;
+    top: 11px;
+    right: 11px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: rgba(8, 13, 26, 0.85);
+    color: white;
+    font-size: 17px;
+    display: grid;
+    place-items: center;
+    opacity: 0;
+    transition: 0.2s;
+}
+
+.preview-card:hover .remove-preview,
+.remove-preview:focus {
+    opacity: 1;
+}
+
+.remove-preview:hover {
+    background: #ef4444;
+}
+
+/* =========================================
+   STATUS COLORS
+========================================= */
+
+.status.info {
+    color: #9bb0ff;
+}
+
+.status.success {
+    color: var(--success);
+}
+
+.status.error {
+    color: #ff8585;
+}
+
+/* Keep remove controls accessible on touch devices */
+@media (hover: none) {
+    .remove-preview {
+        opacity: 1;
+    }
+}
+/* Dynamic USB status */
+
+.usb-connected {
+    color: #4adea2;
+    border-color: rgba(74, 222, 162, 0.2);
+}
+
+.usb-connected .live-dot {
+    background: #4adea2;
+}
+
+.usb-disconnected {
+    color: #ff8585;
+    border-color: rgba(255, 100, 100, 0.25);
+}
+
+.usb-disconnected .live-dot {
+    background: #ff6262;
+    box-shadow: 0 0 10px rgba(255, 98, 98, 0.5);
+}
