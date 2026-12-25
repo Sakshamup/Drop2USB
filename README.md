@@ -32,6 +32,12 @@ Drop2USB is a lightweight photo-transfer application built with FastAPI, HTML, C
 5. Select and upload photos.
 6. Photos are saved directly to the laptop's USB drive.
 
+## 📸 Screenshots
+
+![Drop2USB Homepage](screenshots/homepage.png)
+
+![Upload Preview](screenshots/upload-preview.png)
+
 ## 📁 Storage Location
 
 By default, uploaded photos are stored in:
