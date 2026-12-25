@@ -34,9 +34,9 @@ Drop2USB is a lightweight photo-transfer application built with FastAPI, HTML, C
 
 ## 📸 Screenshots
 
-![Drop2USB Homepage] (screenshots/Screenshot 2026-12-25 112733.png)
+![Drop2USB Homepage](screenshots/Screenshot%202026-12-25%20112733.png)
 
-![Upload Preview] (screenshots/Screenshot 2026-12-25 112741.png)
+![Upload Preview](screenshots/Screenshot%202026-12-25%20112741.png)
 
 ## 📁 Storage Location
 
